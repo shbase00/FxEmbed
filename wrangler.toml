@@ -1,0 +1,10 @@
+name = "fxembed-shadow"
+main = "./dist/worker.js"
+compatibility_date = "2026-04-11"
+send_metrics = false
+workers_dev = true
+
+
+
+
+
